@@ -2,7 +2,7 @@
 
 Dashboard de ventas construido en Excel con tablas y gráficos dinámicos, segmentadores y macros VBA que automatizan las tareas repetitivas: restablecer filtros, actualizar datos, exportar a PDF y generar un resumen ejecutivo de KPIs.
 
-![Vista del dashboard](images/dashboard.png)
+![Vista del dashboard](images/images/dashboard.png)
 
 ## Objetivo
 
@@ -25,9 +25,9 @@ Analizar las órdenes, ventas y rentabilidad de una tienda por periodo, región 
 | Exportar a PDF | `ExportarDashboardPDF` | Exporta el dashboard a PDF respetando el área de impresión, con la fecha en el nombre del archivo. |
 | Resumen ejecutivo | `GenerarResumenEjecutivo` | Crea la hoja "Resumen" con ventas totales, ganancia, margen y detalle por región. |
 
-La macro auxiliar `CrearBotones` genera los botones en la hoja del dashboard. El código completo está en [`macros/Macros_Sales_Dashboard.bas`](macros/Macros_Sales_Dashboard.bas).
+La macro auxiliar `CrearBotones` genera los botones en la hoja del dashboard. El código completo está en [`macros/Macros_Sales_Dashboard.bas`](images/macros/Macros_Sales_Dashboard.bas).
 
-![Hoja Resumen](images/resumen.png)
+![Hoja Resumen](images/images/resumen.png)
 
 ## Estructura del repositorio
 
